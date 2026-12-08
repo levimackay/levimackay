@@ -49,3 +49,9 @@ I built these by directing AI coding agents. The agent writes the code, tests in
 I speak Serbian, Croatian and Bosnian, and compiled a 301-page [Serbo-Croatian dictionary](https://github.com/levimackay/srpsko-hrvatski) from two years of my own handwritten field notes.
 
 I am looking for a Summer 2027 software engineering internship. My [resume](https://levimackay.com/resume.pdf) has the details, and you can reach me through [my portfolio](https://levimackay.com/#contact) or [LinkedIn](https://www.linkedin.com/in/levi-mackay-217380396/).
+
+<div align="center">
+
+![Streak stats](./profile/streak.svg)
+
+</div>

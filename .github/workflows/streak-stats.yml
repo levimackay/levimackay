@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Generate streak stats
-        uses: DenverCoder1/github-readme-streak-stats@main
+        uses: DenverCoder1/github-readme-streak-stats@f7d79a7afc4ed21c0911460494045536d61ee58a # main as of 2026-12-06
         with:
           options: user=${{ github.repository_owner }}&theme=synthwave&hide_border=true&disable_animations=true
           path: profile/streak.svg

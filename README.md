@@ -38,7 +38,6 @@ I built these by directing AI coding agents. The agent writes the code, tests in
 - **[beacon](https://github.com/levimackay/beacon)** is a native macOS menu bar app and WidgetKit widget in SwiftUI (about 2,150 lines of Swift) that monitors my own machines and websites. A Go hub collects host metrics and website checks into SQLite. CI runs 235 Go tests under the race detector. The design doc, an agent-run security audit and the fixes it led to are all in the repo.
 - **[Lydia](https://github.com/levimackay/lydia-cli)** is a local AI coding agent for the terminal. It runs on local Ollama models with no API keys needed, reads code, proposes edits as diffs to confirm, runs commands and drives git. It is on [PyPI](https://pypi.org/project/lydia-cli/), has 413 tests with CI on Python 3.11 to 3.13, and has two merged pull requests from outside developers.
 - **[McKay Jewelers](https://mckayjewelersmagicvalley.com)** is a jewelry store in Twin Falls, Idaho, and my first paying client. I wrote the contract, then designed, built and launched the site on Cloudflare, including the domain and DNS. [Case study](https://levimackay.com/work/mckay-jewelers/).
-- **[contrail](https://github.com/levimackay/contrail)** is a prototype Claude Code plugin in TypeScript. It shows the trail behind an agent's edits and commands and grades each link by the evidence for it. 302 tests.
 
 ## Experience
 

@@ -54,3 +54,4 @@ I am looking for a Summer 2027 software engineering internship. My [resume](http
 ![Streak stats](./profile/streak.svg)
 
 </div>
+
